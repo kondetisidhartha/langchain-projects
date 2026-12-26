@@ -1,0 +1,49 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment variables and secrets (API keys for OpenAI, Anthropic, LangSmith, etc.)
+.env
+.env.*
+!.env.example
+
+# Testing / type checking / linting caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LangChain / LangGraph local artifacts
+.langgraph_api/
+.cache/
+*.sqlite
+*.db
+
+# Local vector stores
+chroma_db/
+.chroma/
+faiss_index/
+
+# Logs
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
