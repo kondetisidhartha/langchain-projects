@@ -1,3 +1,14 @@
+# My LangChain Projects
+
+My own work while following Eden Marco's LangChain course:
+
+- [`hello-world/`](hello-world): a first LangChain chain
+- [`search-agent/`](search-agent): an agent that searches the web with Tavily
+
+Based on [emarco177/langchain-course](https://github.com/emarco177/langchain-course), licensed under [Apache 2.0](LICENSE). The original course README follows.
+
+---
+
 # LangChain- Develop AI Agents with LangChain & LangGraph 🦜🔗
 
 **Learn LangChain and LangGraph by building real world AI Agents (Python, Latest Version V.1.0+)**
